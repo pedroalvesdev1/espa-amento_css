@@ -1,0 +1,8 @@
+#margem {
+    border: 5px solid black;
+    margin: 50px 50px 70px 20px;
+}
+#padding {
+    border: 5px solid rgb(255, 0, 0);
+    padding: 50px 50px 75px 100px;
+}
